@@ -1,0 +1,34 @@
+
+# Data Collection
+requests
+pandas
+numpy
+pyarrow
+python-dotenv
+tqdm
+
+# Data Validation
+pydantic
+
+# Data Analysis
+scipy
+statsmodels
+scikit-learn
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+geopandas
+folium
+
+# Jupyter Environment
+jupyter
+ipykernel
+
+# Interactive Dashboard
+streamlit
+
+# Testing and Code Quality
+pytest
+ruff
