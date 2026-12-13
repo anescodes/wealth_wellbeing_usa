@@ -1,100 +1,127 @@
 # Wealth & Wellbeing USA
 
-> A county-level data analytics project exploring the relationships between wealth, socioeconomic inequality, public safety, and healthcare across the United States.
+### Exploring the Relationship Between Wealth, Inequality, Public Safety, and Healthcare Across US Counties
 
-## Project Overview
+## Overview
 
-**Wealth & Wellbeing USA** is a data analytics project that investigates how economic conditions are related to crime, healthcare access, and population health across US counties.
+**Wealth & Wellbeing USA** is a data science project that investigates the relationship between socioeconomic conditions, public safety, healthcare accessibility, and population health across counties in the United States.
 
-The project combines public datasets from reliable sources, processes and analyzes the data using Python, and presents findings through visualizations, research notebooks, and an interactive dashboard.
+The project aims to understand whether counties with higher household incomes and stronger socioeconomic conditions tend to experience:
 
-### Main Research Question
+- Lower poverty and unemployment rates.
+- Better public safety outcomes.
+- Greater access to healthcare services.
+- Better population health indicators.
 
-**Are wealthier US counties generally safer and healthier, with better access to healthcare?**
-
-The project also explores exceptions and differences between counties. It focuses on identifying statistical relationships and geographic patterns, not proving that wealth directly causes better outcomes.
-
-## Research Objectives
-
-1. Analyze economic conditions and income inequality across US counties.
-2. Explore the relationship between wealth, poverty, and crime.
-3. Study healthcare access and population health.
-4. Identify counties with unexpected social and economic outcomes.
-5. Group counties according to their socioeconomic characteristics.
-6. Present findings through clear visualizations and statistical analysis.
+Rather than assuming that wealth automatically leads to better outcomes, this project seeks to identify patterns, correlations, disparities, and exceptions across different US counties.
 
 ## Research Questions
 
-- Do wealthier counties have lower crime rates?
-- Is poverty associated with higher crime rates?
-- Do wealthier counties have better health outcomes?
-- Is healthcare more accessible in wealthier counties?
-- Are there wealthy counties with high crime rates or poor health outcomes?
-- Are there lower-income counties with relatively good health and safety indicators?
-- How do population density, education, and age affect these relationships?
+1. Are wealthier counties generally healthier than less wealthy counties?
+2. Is household income associated with lower crime rates?
+3. Does healthcare availability correlate with better population health?
+4. How do poverty, education, and unemployment relate to public safety?
+5. Which counties demonstrate strong socioeconomic conditions but unexpectedly poor health or safety outcomes?
+6. Can counties be grouped into distinct socioeconomic and wellbeing profiles?
 
-## Scope and Unit of Analysis
+## Geographic Scope
 
-- **Geographic coverage:** United States.
+- **Country:** United States.
 - **Unit of analysis:** Counties and county-equivalents.
-- **Geographic identifier:** County FIPS code.
-- **Time period:** Based on the available and compatible reporting periods of each dataset.
+- **Geographic identifier:** Five-digit county FIPS code.
+- **Time coverage:** Determined by the availability and compatibility of each dataset.
 
-The initial analysis focuses on counties. Census-tract analysis may be considered in a future extension.
+Different datasets may cover different reporting periods. Their reference years and geographic coverage will be documented before integration.
 
 ## Data Sources
 
-The project uses public datasets from official and documented sources.
+The project will use publicly available data from official US government and research sources.
 
-| Source | Purpose | Examples of data |
-|---|---|---|
-| US Census Bureau — ACS | Economic and demographic information | Income, poverty, education, unemployment, population |
-| FBI Crime Data Explorer | Public safety | Violent crime and property crime |
-| CDC PLACES | Population health | Diabetes, obesity, smoking, high blood pressure |
-| HRSA — AHRF | Healthcare resources | Physicians, hospitals, healthcare workforce |
-| County Health Rankings | Additional health and social indicators | Healthcare access, health outcomes, social conditions |
-
-More information about the datasets is available in [`docs/data_sources.md`](docs/data_sources.md).
-
-## Project Workflow
-
-The project follows five main steps:
-
-1. **Data Collection:** Collect public datasets from official US sources.
-2. **Data Cleaning:** Clean and prepare the datasets for analysis.
-3. **Data Integration:** Combine datasets using county FIPS codes.
-4. **Data Analysis:** Explore relationships between wealth, crime, and healthcare.
-5. **Visualization:** Present findings through charts, maps, and an interactive dashboard.
-
-## Analytical Methods
-
-| Method | Purpose |
+| Source | Data |
 |---|---|
-| Descriptive Statistics | Understand the data and its distributions |
-| Data Visualization | Discover patterns and differences |
-| Correlation Analysis | Explore relationships between indicators |
-| Hypothesis Testing | Evaluate statistical differences |
-| Linear Regression | Study relationships while considering other factors |
-| Clustering | Identify groups of similar counties |
-| PCA | Explore the main dimensions of socioeconomic data |
-| Geospatial Analysis | Visualize geographic patterns |
+| US Census Bureau – ACS | Household income, poverty, education, unemployment, population |
+| FBI Crime Data Explorer | Violent crime and property crime |
+| CDC PLACES | Diabetes, obesity, smoking, high blood pressure |
+| HRSA – AHRF | Physicians, hospitals, healthcare workforce |
+| County Health Rankings | Additional health and socioeconomic indicators |
+
+Official sources:
+
+- [US Census Bureau](https://www.census.gov/data/developers/data-sets/acs-5year.html)
+- [FBI Crime Data Explorer](https://cde.ucr.cjis.gov/)
+- [CDC PLACES](https://www.cdc.gov/places/)
+- [HRSA Area Health Resources Files](https://data.hrsa.gov/topics/health-workforce/ahrf)
+- [County Health Rankings](https://www.countyhealthrankings.org/)
+
+## Methodology
+
+The project follows a structured data science workflow.
+
+### 1. Data Collection
+
+Collect datasets from official sources using APIs and downloadable CSV/ZIP files.
+
+### 2. Data Validation
+
+Evaluate:
+- Missing values.
+- Duplicate records.
+- Invalid observations.
+- Geographic coverage.
+- Reporting periods.
+- Data consistency.
+
+### 3. Data Cleaning and Processing
+
+- Standardize column names.
+- Convert data types.
+- Handle missing values appropriately.
+- Construct standardized five-digit county FIPS identifiers.
+- Calculate relevant socioeconomic and health indicators.
+
+### 4. Data Integration
+
+Combine datasets using county FIPS codes while documenting differences in reporting years, definitions, and geographic coverage.
+
+### 5. Exploratory Data Analysis
+
+Use descriptive statistics and visualizations to investigate distributions, trends, and relationships.
+
+### 6. Statistical Analysis
+
+Planned techniques:
+
+- Correlation analysis.
+- Hypothesis testing.
+- Linear regression.
+- Principal Component Analysis (PCA).
+- Clustering and county segmentation.
+
+### 7. Geospatial Analysis
+
+Explore geographic differences and spatial patterns across US counties using maps.
+
+### 8. Reporting and Dashboard
+
+Present findings through visualizations, a final analytical report, and an interactive dashboard.
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Category | Technologies |
 |---|---|
-| Python | Main programming language |
-| Pandas & NumPy | Data processing and analysis |
-| Matplotlib & Seaborn | Data visualization |
-| Plotly | Interactive visualizations |
-| SciPy & Statsmodels | Statistical analysis |
-| Scikit-learn | Machine learning and clustering |
-| GeoPandas | Geographic data analysis |
-| Jupyter Notebook | Research and experimentation |
-| Streamlit or Power BI | Interactive dashboard |
-| Git & GitHub | Version control |
+| Programming | Python |
+| Data manipulation | Pandas, NumPy |
+| Data collection | Requests, REST APIs |
+| Statistics | SciPy, Statsmodels |
+| Machine Learning | Scikit-learn |
+| Visualization | Matplotlib, Seaborn, Plotly |
+| Geospatial analysis | GeoPandas, Folium |
+| Development | Jupyter Notebook |
+| Dashboard | Streamlit |
+| Testing and quality | Pytest, Ruff |
+| Version control | Git, GitHub |
 
-## Repository Structure
+## Project Structure
 
 ```text
 wealth_wellbeing_usa/
@@ -106,7 +133,6 @@ wealth_wellbeing_usa/
 │   └── final/
 │
 ├── docs/
-│   
 │   ├── data_sources.md
 │   ├── data_dictionary.md
 │   └── methodology.md
@@ -126,27 +152,33 @@ wealth_wellbeing_usa/
 │       ├── config.py
 │       │
 │       ├── ingestion/
+│       │   ├── __init__.py
 │       │   ├── census.py
 │       │   ├── fbi.py
 │       │   ├── cdc.py
-│       │   └── hrsa.py
+│       │   ├── hrsa.py
+│       │   └── county_health_rankings.py
 │       │
 │       ├── validation/
+│       │   ├── __init__.py
 │       │   ├── schemas.py
 │       │   └── quality_checks.py
 │       │
 │       ├── processing/
+│       │   ├── __init__.py
 │       │   ├── cleaning.py
 │       │   ├── geography.py
 │       │   ├── features.py
 │       │   └── integration.py
 │       │
 │       ├── analysis/
+│       │   ├── __init__.py
 │       │   ├── descriptive.py
 │       │   ├── statistical.py
 │       │   └── clustering.py
 │       │
 │       └── visualization/
+│           ├── __init__.py
 │           ├── charts.py
 │           └── maps.py
 │
@@ -156,59 +188,97 @@ wealth_wellbeing_usa/
 │
 ├── .env.example
 ├── .gitignore
-├── LICENSE
 ├── requirements.txt
 ├── pyproject.toml
 └── README.md
 ```
 
-## Data Quality and Responsible Analysis
+## Data Management
 
-The project uses public, aggregated data. Important considerations include:
+The project separates datasets into four stages:
 
+| Directory | Purpose |
+|---|---|
+| `data/raw/` | Original downloaded datasets |
+| `data/interim/` | Intermediate transformations |
+| `data/processed/` | Cleaned and standardized datasets |
+| `data/final/` | Integrated datasets ready for analysis |
+
+Original raw datasets will remain unchanged to preserve reproducibility.
+
+Large datasets and sensitive configuration files will not be committed to GitHub.
+
+## Responsible Data Analysis
+
+This project recognizes several methodological limitations:
+
+- Correlation does not imply causation.
 - Missing crime reports must not be interpreted as zero crime.
-- Crime comparisons must account for reporting coverage.
-- Statistical estimates may contain uncertainty.
+- Different datasets may have different reporting periods and coverage.
 - Healthcare availability does not necessarily represent healthcare quality.
-- Correlation does not prove causation.
-- County-level results do not describe every individual living in that county.
+- Statistical estimates may contain uncertainty.
+- County-level patterns cannot automatically be generalized to individuals (ecological fallacy).
 
-The goal is to analyze communities responsibly without making unsupported assumptions or stigmatizing populations.
+These limitations will be considered throughout the analysis and interpretation of results.
+
+## Project Roadmap
+
+- [x] Define research objectives and questions.
+- [x] Design the initial project architecture.
+- [ ] Implement data collection modules.
+- [ ] Collect socioeconomic datasets.
+- [ ] Collect crime datasets.
+- [ ] Collect healthcare and public health datasets.
+- [ ] Perform data quality audits.
+- [ ] Clean and standardize datasets.
+- [ ] Integrate datasets using county FIPS.
+- [ ] Perform exploratory data analysis.
+- [ ] Conduct statistical analysis.
+- [ ] Perform clustering and PCA.
+- [ ] Develop geospatial visualizations.
+- [ ] Build an interactive dashboard.
+- [ ] Publish the final analytical report.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/wealth_wellbeing_usa.git
+cd wealth_wellbeing_usa
+```
+
+Create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Configure environment variables by copying `.env.example` to `.env` and adding the required API credentials.
 
 ## Project Status
 
-**Current stage:** Project specification and data collection preparation.
+**Status:** Initial development — Data Collection
 
-Planned milestones:
+The project is currently focused on implementing reliable data ingestion pipelines and documenting the provenance, coverage, and quality of each dataset.
 
-- [ ] Collect and document Census ACS data.
-- [ ] Collect CDC PLACES health indicators.
-- [ ] Prepare county FIPS identifiers.
-- [ ] Integrate healthcare data from HRSA.
-- [ ] Examine FBI crime data and reporting coverage.
-- [ ] Build the final analytical dataset.
-- [ ] Perform exploratory and statistical analysis.
-- [ ] Develop visualizations and dashboard.
-- [ ] Complete the final research report.
+## Contact
 
-## Expected Results
+**Anes Abdelmounaim Touati**
 
-The final project will include:
+- **Email:** [anes.abdelmounaim.touati@gmail.com](mailto:anes.abdelmounaim.touati@gmail.com)
+- **Portfolio:** [anestouati.tech](https://anestouati.tech)
 
-- Documented public datasets.
-- A reproducible Python data processing pipeline.
-- A cleaned and integrated county-level dataset.
-- Exploratory and statistical analysis notebooks.
-- Visualizations and an interactive dashboard.
-- A final research report explaining the findings and limitations.
+Feel free to reach out for research discussions, collaboration, or feedback.
 
-## Author
+## License
 
-**Anes Touati**
-
-- Portfolio: [anestouati.tech](https://anestouati.tech)
-- Email: anes.abdelmounaim.touati@gmail.com
-
-## Disclaimer
-
-This project is developed for educational and research purposes. Its findings describe statistical relationships and geographic patterns. They should not be interpreted as proof of direct causation.
+This project is intended for educational, research, and portfolio purposes. A license will be specified once the repository's distribution terms are finalized.
